@@ -68,6 +68,7 @@
 .ly-piece--main .d-row small, .ly-piece--main .d-row b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
 .ly-piece--main .d-main { padding-right: var(--ly-cut-room); }
 .d-chip--late { background: #fcebee; color: #a10c24; }
+@media (max-width: 1023px) { .ap-win .d-win__body { grid-template-columns: 1fr; } .ap-win .d-side { display: none; } .ly-piece--main .d-row { grid-template-columns: 32px minmax(0, 1fr) 84px 92px; } }
 @media (max-width: 639px) { .ly-piece--main .d-row { grid-template-columns: 32px minmax(0, 1fr) 84px; } .ly-piece--main .d-row .d-chip { display: none; } .ap-win .d-tabs { display: none; } .ap-win .d-win__body { grid-template-columns: 1fr; } .ap-win .d-side { display: none; } .ly-piece--main .d-row:nth-child(n+3) { display: none; } .roles .shot__img { aspect-ratio: 4 / 3.6; } }
 .d-note__line { display: flex; align-items: center; gap: 10px; padding: 7px 0; font-size: 13px; color: #3d4247; border-top: 1px solid rgb(0 0 0 / .06); }
 .d-note__line:first-of-type { border-top: 0; }
